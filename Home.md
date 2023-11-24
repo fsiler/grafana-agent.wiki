@@ -1,5 +1,9 @@
 Welcome to the grafana-agent wiki!
 
+## Build
+```bash
+make agent
+```
 
 ## Code setup
 ```powershell
@@ -16,5 +20,5 @@ choco feature enable -n allowGlobalConfirmation
 choco feature enable -n useFipsCompliantChecksums
 choco feature enable -n useRememberedArgumentsForUpgrades
 choco upgrade all
-choco install vscode make mingw yarn golang
+choco install git vscode make mingw yarn golang
 ```
