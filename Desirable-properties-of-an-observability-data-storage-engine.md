@@ -6,13 +6,15 @@
 - access partitioning
 - label lookup
 
-## Problems with Thanos
+## Issues with existing platforms
+### Problems with Thanos
 
-## Problems with Loki
+### Problems with Loki
 
-## Problems with Tempo
+### Problems with Tempo
 
-## Problems with InfluxDB
+### Problems with InfluxDB
 
 ## Candidates
 - [Solr](https://solr.apache.org/)
+- CockroachDB
