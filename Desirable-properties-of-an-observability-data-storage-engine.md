@@ -1,0 +1,4 @@
+- time series?
+- able to handle trace spans, exemplars, metrics, logs, possibly KV
+- backs to blob storage
+- out of order writes
