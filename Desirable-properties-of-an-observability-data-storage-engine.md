@@ -6,5 +6,13 @@
 - access partitioning
 - label lookup
 
+## Problems with Thanos
+
+## Problems with Loki
+
+## Problems with Tempo
+
+## Problems with InfluxDB
+
 ## Candidates
 - [Solr](https://solr.apache.org/)
