@@ -1,7 +1,8 @@
-- time series?
-- able to handle trace spans, exemplars, metrics, logs, possibly KV
+- time series
+  - able to handle trace spans, exemplars, metrics, logs, possibly KV
+  - out of order writes
+  - ability to introspect labels and values
 - backs to blob storage
-- out of order writes
 - query aggregation
 - access partitioning
 - label lookup
