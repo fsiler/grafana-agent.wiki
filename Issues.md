@@ -1,0 +1,7 @@
+- large binary size
+  - could we split this out to just be static mode?
+- no `consul-template` support for config
+- CPU hungry
+  - need to profile
+  - suspect `windows_exporter` could stand to be optimized
+    - would be nice to specify just the metrics we want and reduce the collection footprint, rather than collecting all and filtering later
